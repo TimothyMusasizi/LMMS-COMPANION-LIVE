@@ -175,3 +175,7 @@ python3 looper.py
 ## Repository
 
 https://github.com/TimothyMusasizi/LMMS-COMPANION-LIVE
+
+## Future alternatives
+
+See [Better Alternatives and Future Improvements](docs/ALTERNATIVES.md) for GUI, MIDI transport, analysis, accompaniment, state-management, and testing options.
