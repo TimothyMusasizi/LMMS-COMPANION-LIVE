@@ -1,0 +1,12 @@
+{
+  "bpm": 100,
+  "beats_per_bar": 4,
+  "sections": {
+    "1": { "name": "Intro",  "file": "songs/intro.mid",  "loop": true },
+    "2": { "name": "Verse",  "file": "songs/verse.mid",  "loop": true },
+    "3": { "name": "Chorus", "file": "songs/chorus.mid", "loop": true },
+    "4": { "name": "Fill -> Chorus", "file": "songs/fill.mid", "loop": false, "next": "3" },
+    "5": { "name": "Bridge", "file": "songs/bridge.mid", "loop": true },
+    "6": { "name": "Outro",  "file": "songs/outro.mid",  "loop": false }
+  }
+}
